@@ -1,0 +1,323 @@
+Module 1: Java Basics (20 Problems)
+Hello World
+Print Name
+Add Two Integers
+Largest of Two Numbers
+Largest of Three Numbers
+Even or Odd
+Positive, Negative or Zero
+Swap Two Numbers
+Multiplication Table
+Area of Circle
+Simple Interest
+Celsius to Fahrenheit
+Fahrenheit to Celsius
+ASCII Value of Character
+Read Character and Print
+Read Float and Print
+Sum of Three Numbers
+Average of Numbers
+Calculator using Switch
+Leap Year
+Module 2: If-Else (20 Problems)
+Largest of Three Numbers
+Smallest of Three Numbers
+Grade Calculator
+Voting Eligibility
+Divisible by 5 and 11
+Character is Alphabet or Not
+Vowel or Consonant
+Profit or Loss
+Salary Calculation
+Electricity Bill
+Student Pass/Fail
+Triangle Validity
+Find Greatest
+Find Youngest
+Positive & Even
+Number Range Check
+Discount Calculation
+Bonus Calculation
+BMI Category
+Age Category
+Module 3: Loops (25 Problems)
+Print 1 to 10
+Print 10 to 1
+Even Numbers
+Odd Numbers
+Sum of N Numbers
+Factorial
+Fibonacci
+Prime Number
+Armstrong Number
+Palindrome Number
+Reverse Number
+Count Digits
+Sum of Digits
+Product of Digits
+GCD
+LCM
+Perfect Number
+Strong Number
+Neon Number
+Automorphic Number
+Power
+Table
+Count Even Digits
+Count Odd Digits
+Number Pattern
+Module 4: Pattern Programs (25 Problems)
+Square
+Rectangle
+Right Triangle
+Left Triangle
+Inverted Triangle
+Pyramid
+Inverted Pyramid
+Diamond
+Hollow Square
+Hollow Rectangle
+Hollow Pyramid
+Butterfly
+X Pattern
+Number Triangle
+Floyd Triangle
+Pascal Triangle
+Alphabet Triangle
+Reverse Alphabet
+Hollow Diamond
+Sandglass
+Hourglass
+Zigzag
+Cross
+Spiral
+Star Pyramid
+Module 5: Arrays (30 Problems)
+Read Array
+Print Array
+Sum of Array
+Average
+Largest
+Smallest
+Second Largest
+Reverse Array
+Copy Array
+Merge Arrays
+Sort Array
+Binary Search
+Linear Search
+Remove Duplicates
+Frequency Count
+Count Even
+Count Odd
+Rotate Left
+Rotate Right
+Move Zeroes
+Missing Number
+Duplicate Number
+Max Difference
+Min Difference
+Union
+Intersection
+Prefix Sum
+Kadane's Algorithm
+Two Sum
+Majority Element
+Module 6: Strings (30 Problems)
+Reverse String
+Palindrome
+Count Vowels
+Count Consonants
+Count Words
+Character Frequency
+Duplicate Characters
+Remove Spaces
+Replace Character
+Compare Strings
+Anagram
+Reverse Words
+Capitalize Words
+Longest Word
+Shortest Word
+First Non-Repeated Character
+Remove Duplicates
+Toggle Case
+ASCII Conversion
+Compress String
+String Rotation
+String Builder
+String Buffer
+Substring
+Split
+Trim
+Contains
+StartsWith
+EndsWith
+IndexOf
+Module 7: Methods (15 Problems)
+Method with no arguments
+Method with arguments
+Return type
+Method Overloading
+Recursive Factorial
+Recursive Fibonacci
+Prime Method
+Palindrome Method
+Armstrong Method
+Calculator Methods
+Swap using Method
+Array Method
+String Method
+Max Method
+Min Method
+Module 8: OOP (30 Problems)
+Class & Object
+Constructor
+Parameterized Constructor
+Copy Constructor (concept)
+this keyword
+super keyword
+Encapsulation
+Inheritance
+Single Inheritance
+Multilevel Inheritance
+Hierarchical Inheritance
+Method Overloading
+Method Overriding
+Runtime Polymorphism
+Abstraction
+Interface
+Multiple Inheritance using Interface
+Static
+Final
+Access Modifiers
+Object Class
+toString()
+equals()
+hashCode()
+Inner Class
+Anonymous Class
+Abstract Class
+Interface Default Methods
+Marker Interface
+Functional Interface
+Module 9: Exception Handling (15 Problems)
+try-catch
+Multiple catch
+finally
+throw
+throws
+Custom Exception
+Arithmetic Exception
+Array Index Exception
+Null Pointer Exception
+Number Format Exception
+File Exception
+Nested try
+Exception Propagation
+User Defined Exception
+Interview Questions
+Module 10: Collections (35 Problems)
+ArrayList
+LinkedList
+Vector
+Stack
+Queue
+PriorityQueue
+HashSet
+LinkedHashSet
+TreeSet
+HashMap
+LinkedHashMap
+TreeMap
+Iterator
+ListIterator
+Comparable
+Comparator
+Generics
+Streams
+Lambda
+forEach
+Filter
+Map
+Reduce
+Optional
+Practice Programs...
+Module 11: File Handling (10 Problems)
+Create File
+Read File
+Write File
+Append File
+BufferedReader
+BufferedWriter
+FileReader
+FileWriter
+Serialization
+Deserialization
+Module 12: Multithreading (15 Problems)
+Thread Class
+Runnable
+Sleep
+Join
+Synchronization
+Deadlock
+Producer Consumer
+Thread Priority
+Daemon Thread
+Interview Questions
+Module 13: JDBC (20 Problems)
+Connection
+Insert
+Update
+Delete
+Select
+PreparedStatement
+Batch
+Transaction
+CallableStatement
+Mini CRUD Project
+Module 14: Java 8 (20 Problems)
+Lambda
+Functional Interface
+Stream API
+Filter
+Map
+Reduce
+Collect
+Optional
+Method Reference
+Date & Time API
+Module 15: DSA / Interview (50+ Problems)
+Two Sum
+Binary Search
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort
+Quick Sort
+Linked List
+Stack
+Queue
+Trees
+HashMap
+Sliding Window
+Recursion
+Dynamic Programming (basic)
+🎯 Mana Goal
+
+Ee roadmap lo 300+ problems untayi.
+
+Prathi problem ki nenu:
+
+✅ Concept
+✅ Problem Statement
+✅ Logic
+✅ Dry Run
+✅ Java Code
+✅ Time Complexity
+✅ Interview Questions
+✅ Homework
+
+anni explain chestha.
+
+Naa suggestion: Ee roadmap ni exact order lo follow cheddam. Endukante prathi module mundu module concepts meeda build avutundi. Ila velthe Java Core complete ayyaka Spring Boot nerchukovadam chala easy avutundi.
